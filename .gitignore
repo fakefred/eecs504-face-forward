@@ -1,0 +1,9 @@
+archive/
+__pycache__/
+data/
+lfw/
+.ipynb_checkpoints/
+*.pdf
+*.pyc
+*.ppm
+*.txt
